@@ -4,6 +4,8 @@
 
 # AntFlow
 
+![AntFlow worker pool vs basic async](docs/images/workflow.gif)
+
 ## Why AntFlow?
 
 I was processing massive amounts of data using OpenAI's Batch API. The workflow had four steps:
