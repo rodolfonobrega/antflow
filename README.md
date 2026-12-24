@@ -4,7 +4,7 @@
 
 # AntFlow
 
-![AntFlow ants working on a multi-stage async assembly line](docs/images/workflow.gif)
+![AntFlow ants working on a multi-stage async assembly line](docs/images/ants-handoff.gif)
 
 ## Why AntFlow?
 
