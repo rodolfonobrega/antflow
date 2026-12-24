@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/images/antflow-logo.png" alt="AntFlow Logo" width="800">
+  <img src="docs/images/hero.png" alt="AntFlow — Async worker pools, retries and pipelines for Python" width="100%">
 </p>
 
 # AntFlow
 
-![AntFlow worker pool vs basic async](docs/images/workflow.gif)
+![AntFlow ants working on a multi-stage async assembly line](docs/images/workflow.gif)
 
 ## Why AntFlow?
 
@@ -22,14 +22,6 @@ In practice, 9 batches would finish in 5 minutes and one would take 30. That one
 AntFlow fixes this with a worker pool model: each worker picks up the next task as soon as it finishes, so slow tasks never block fast ones. Worker count, retry logic, and stage configuration stay in your hands.
 
 My batch processing went from hours to a fraction of the time.
-
-<p align="center">
-  <img src="docs/images/antflow-workers.png" alt="AntFlow Workers" width="600">
-</p>
-
-<p align="center">
-  <img src="docs/images/antflow-demo.gif" alt="AntFlow Demo" width="700">
-</p>
 
 ---
 
